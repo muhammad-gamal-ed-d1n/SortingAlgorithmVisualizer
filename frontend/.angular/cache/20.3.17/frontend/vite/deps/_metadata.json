@@ -1,55 +1,52 @@
 {
-  "hash": "ba6ef69f",
-  "configHash": "1294b018",
+  "hash": "eb6be41a",
+  "configHash": "b6bb07aa",
   "lockfileHash": "b26c4947",
-  "browserHash": "393b9401",
+  "browserHash": "339cefbf",
   "optimized": {
     "@angular/core": {
       "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
       "file": "@angular_core.js",
-      "fileHash": "7cffad08",
+      "fileHash": "919faa0b",
       "needsInterop": false
     },
     "@angular/platform-browser": {
       "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
       "file": "@angular_platform-browser.js",
-      "fileHash": "6ae39414",
+      "fileHash": "daab6126",
       "needsInterop": false
     },
     "@angular/router": {
       "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
       "file": "@angular_router.js",
-      "fileHash": "fcda964c",
+      "fileHash": "685cad66",
       "needsInterop": false
-    },
-    "@stomp/stompjs": {
-      "src": "../../../../../../node_modules/@stomp/stompjs/bundles/stomp.umd.js",
-      "file": "@stomp_stompjs.js",
-      "fileHash": "f2c2902e",
-      "needsInterop": true
-    },
-    "sockjs-client": {
-      "src": "../../../../../../node_modules/sockjs-client/lib/entry.js",
-      "file": "sockjs-client.js",
-      "fileHash": "f99faa11",
-      "needsInterop": true
     },
     "zone.js": {
       "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
       "file": "zone__js.js",
-      "fileHash": "0c410bb3",
+      "fileHash": "17fc65d0",
       "needsInterop": true
+    },
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "f19c7f73",
+      "needsInterop": false
     }
   },
   "chunks": {
-    "chunk-CNP3UV4M": {
-      "file": "chunk-CNP3UV4M.js"
+    "chunk-4OBCWAYL": {
+      "file": "chunk-4OBCWAYL.js"
     },
-    "chunk-KNTIGK3Z": {
-      "file": "chunk-KNTIGK3Z.js"
+    "chunk-6PT2FZFB": {
+      "file": "chunk-6PT2FZFB.js"
     },
-    "chunk-3OV72XIM": {
-      "file": "chunk-3OV72XIM.js"
+    "chunk-AEMIX5HZ": {
+      "file": "chunk-AEMIX5HZ.js"
+    },
+    "chunk-WDMUDEB6": {
+      "file": "chunk-WDMUDEB6.js"
     }
   }
 }

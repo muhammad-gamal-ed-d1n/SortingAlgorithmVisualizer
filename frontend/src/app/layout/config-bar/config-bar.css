@@ -1,0 +1,27 @@
+:host {
+    flex: 0 0 auto;
+    background-color: #1877F2;
+    border-bottom: solid white 1px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+}
+
+.title {
+    text-align: center;
+    color: white;
+}
+
+.button-group button {
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.button-group button.active {
+    background-color: gainsboro;
+}
