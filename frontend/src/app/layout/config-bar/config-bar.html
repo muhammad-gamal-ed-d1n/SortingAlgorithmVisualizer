@@ -11,6 +11,7 @@
     </div>
     <div class="input-area">
         Input Array: 
-        <input type="text">
+        <input #arrayInput type="text">
+        <button (click)="setArray(arrayInput.value)">Set</button>
     </div>
 </div>

@@ -4,7 +4,9 @@ import { Injectable } from '@angular/core';
   providedIn: 'root',
 })
 export class ConfigService {
-  algorithms: string[] = []
+
+  array: number[] = [];
+  algorithms: string[] = [];
 
   addAlgorithm(alg: string) {
     this.algorithms.push(alg);
@@ -12,5 +14,10 @@ export class ConfigService {
 
   removeAlgorithm(id: number) {
     this.algorithms.splice(id, 1);
+  }
+
+  setArray(array: number[]) {
+    this.array = array;
+    console.log(array)
   }
 }

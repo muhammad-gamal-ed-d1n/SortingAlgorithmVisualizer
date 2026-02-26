@@ -25,4 +25,8 @@ export class ConfigBar {
       this.configService.addAlgorithm(alg);
     }
   }
+
+  setArray(arrayString: string) {
+    this.configService.setArray(arrayString.split(',').map(Number));
+  }
 }

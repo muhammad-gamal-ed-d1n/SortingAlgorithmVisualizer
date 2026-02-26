@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, effect, signal } from '@angular/core';
+import { ConfigService } from '../../services/config-service';
+import { SimulationEngine } from '../../services/simulation-engine';
 
 @Component({
   selector: 'app-visualizer',
@@ -7,6 +9,13 @@ import { Component } from '@angular/core';
   styleUrl: './visualizer.css',
 })
 export class Visualizer {
-  arr = [1, 2, 3 ,4, 5];
-  algorithms: string[] = ['Insertion'];
+  array = signal<number[]>([]);
+  algorithms = signal<string[]>([]);
+
+  constructor(private simulationEngine: SimulationEngine) {
+    effect(() => {
+      this.algorithms.set(simulationEngine.algorithms());
+      this.array.set(simulationEngine.array())
+    })
+  }
 }

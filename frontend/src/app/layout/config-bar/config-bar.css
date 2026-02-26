@@ -9,11 +9,13 @@
 .main {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
 .title {
     text-align: center;
     color: white;
+    padding: 10px;
 }
 
 .button-group button {
@@ -24,4 +26,8 @@
 
 .button-group button.active {
     background-color: gainsboro;
+}
+
+.input-area {
+    padding: 5px;
 }

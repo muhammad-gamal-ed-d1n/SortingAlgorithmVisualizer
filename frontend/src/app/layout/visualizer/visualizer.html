@@ -1,8 +1,11 @@
 <div class="algorithms">
-    <div class="bars">
-        @for (val of arr; track $index) {
+
+    @for (alg of algorithms(); track $index) {
+    <div class="algorithm">
+        @for (val of array(); track $index) {
         <div class="bar" [style.height]="val*20 + 'px'">
         </div>
         }
     </div>
+    }
 </div>
