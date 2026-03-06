@@ -55,7 +55,6 @@ import {
   VERSION,
   ViewportScroller,
   WeekDay,
-  XhrFactory,
   formatCurrency,
   formatDate,
   formatNumber,
@@ -85,7 +84,6 @@ import {
   isPlatformBrowser,
   isPlatformServer,
   normalizeQueryParams,
-  parseCookieValue,
   provideCloudflareLoader,
   provideCloudinaryLoader,
   provideImageKitLoader,
@@ -93,11 +91,15 @@ import {
   provideNetlifyLoader,
   registerLocaleData,
   setRootDomAdapter
-} from "./chunk-DVEAXSQC.js";
+} from "./chunk-R2M65YHJ.js";
+import {
+  XhrFactory,
+  parseCookieValue
+} from "./chunk-R6U7IGMG.js";
 import {
   DOCUMENT,
   IMAGE_CONFIG
-} from "./chunk-KNTIGK3Z.js";
+} from "./chunk-JATG74GU.js";
 import "./chunk-3OV72XIM.js";
 export {
   APP_BASE_HREF,

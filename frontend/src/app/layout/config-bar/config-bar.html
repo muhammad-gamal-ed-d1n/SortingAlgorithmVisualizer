@@ -1,11 +1,8 @@
 <div class="main">
     <div class="title"> Sorting Algorithm<br>Visualizer</div>
     <div class="button-group">
-        <button 
-        *ngFor="let alg of algorithms" 
-        [value]="alg"
-        (click)="toggle(alg)"
-        [class.active]="selectedAlgorithms.includes(alg)">
+        <button *ngFor="let alg of algorithms" [value]="alg" (click)="toggle(alg)"
+            [class.active]="selectedAlgorithms.includes(alg)">
             {{ alg }}
         </button>
         <button (click)="toggleMode()" [class.active]="this.mode === 'Compare'" class="comparison">
@@ -13,8 +10,14 @@
         </button>
     </div>
     <div class="input-area">
-        Input Array: 
+        Input Array:
         <input class="input" #arrayInput type="text">
         <button class="set" (click)="setArray(arrayInput.value)">Set</button>
+
+        <div class="speed-control">
+            Speed:
+            <input type="range" min="10" max="1000" step="10" #speedInput (input)="setSpeed(speedInput.value)">
+            <span>{{speed}} ms</span>
+        </div>
     </div>
 </div>

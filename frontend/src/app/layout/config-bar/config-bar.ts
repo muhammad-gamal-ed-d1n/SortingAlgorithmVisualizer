@@ -12,16 +12,17 @@ export class ConfigBar {
   algorithms = ['Selection', 'Insertion', 'Bubble', 'Merge', 'Heap', 'Quick'];
   selectedAlgorithms: string[] = [];
   mode = 'Visualize';
+  speed = 100;
 
   constructor(private configService: ConfigService) {
-    effect(()=> {
+    effect(() => {
       this.selectedAlgorithms = this.configService.algorithms();
     })
   }
 
   toggle(alg: string) {
     const id = this.selectedAlgorithms.indexOf(alg);
-    if (id != -1) { 
+    if (id != -1) {
       this.configService.removeAlgorithm(id);
     }
     else {
@@ -39,4 +40,9 @@ export class ConfigBar {
     this.configService.toggleMode();
     this.mode = this.configService.mode();
   }
+
+  setSpeed(value: string) {
+    this.speed = Number(value);
+    this.configService.setSpeed(this.speed);
   }
+}

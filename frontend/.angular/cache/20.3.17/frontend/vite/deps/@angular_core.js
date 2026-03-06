@@ -495,7 +495,7 @@ import {
   ɵɵvalidateAttribute,
   ɵɵviewQuery,
   ɵɵviewQuerySignal
-} from "./chunk-KNTIGK3Z.js";
+} from "./chunk-JATG74GU.js";
 import "./chunk-3OV72XIM.js";
 export {
   ANIMATION_MODULE_TYPE,
