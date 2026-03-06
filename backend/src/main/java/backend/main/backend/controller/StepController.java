@@ -1,24 +1,35 @@
 package backend.main.backend.controller;
 
-import backend.main.backend.StepDTO;
+import backend.main.backend.algorithms.BubbleSort;
+import backend.main.backend.algorithms.HeapSort;
 import backend.main.backend.algorithms.InsertionSort;
+import backend.main.backend.algorithms.SelectionSort;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.messaging.handler.annotation.MessageMapping;
 import org.springframework.messaging.handler.annotation.Payload;
 import org.springframework.messaging.handler.annotation.SendTo;
-import org.springframework.messaging.simp.SimpMessageHeaderAccessor;
 import org.springframework.stereotype.Controller;
 
 @Controller
 public class StepController {
     @Autowired
     InsertionSort insertionSort;
+    @Autowired
+    SelectionSort selectionSort;
+    @Autowired
+    BubbleSort bubbleSort;
+    @Autowired
+    HeapSort heapSort;
+
 
     @MessageMapping("/startInsertion")
     @SendTo("/topic/insertion")
     public String start(@Payload int[] arr) {
-        System.out.println("insertion sort started");
-        insertionSort.sort(arr);
-        return "Insertion Started";
+        // insertionSort.sort(arr.clone());
+        // selectionSort.sort(arr.clone());
+        // bubbleSort.sort(arr.clone());
+        heapSort.sort(arr.clone());
+        return "Sorting Started";
     }
 }

@@ -1,11 +1,12 @@
 <div class="algorithms">
 
-    @for (alg of algorithms(); track $index) {
+    @for (alg of algmap.keys(); track $index) {
     <div class="algorithm">
-        @for (val of array(); track $index) {
+        @for (val of algmap.get(alg); track $index) {
         <div class="bar" [style.height]="val*20 + 'px'">
         </div>
         }
     </div>
     }
+    <button (click)="start()">start</button>
 </div>
