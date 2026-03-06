@@ -3,6 +3,8 @@ package backend.main.backend.controller;
 import backend.main.backend.algorithms.BubbleSort;
 import backend.main.backend.algorithms.HeapSort;
 import backend.main.backend.algorithms.InsertionSort;
+import backend.main.backend.algorithms.MergeSort;
+import backend.main.backend.algorithms.QuickSort;
 import backend.main.backend.algorithms.SelectionSort;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -21,6 +23,10 @@ public class StepController {
     BubbleSort bubbleSort;
     @Autowired
     HeapSort heapSort;
+    @Autowired
+    QuickSort quickSort;
+    @Autowired
+    MergeSort mergeSort;
 
 
     @MessageMapping("/startInsertion")
@@ -29,7 +35,9 @@ public class StepController {
         // insertionSort.sort(arr.clone());
         // selectionSort.sort(arr.clone());
         // bubbleSort.sort(arr.clone());
-        heapSort.sort(arr.clone());
+        // heapSort.sort(arr.clone());
+        quickSort.sort(arr.clone(), 0, arr.length);
+        mergeSort.sort(arr.clone(), 0, arr.length - 1);
         return "Sorting Started";
     }
 }
