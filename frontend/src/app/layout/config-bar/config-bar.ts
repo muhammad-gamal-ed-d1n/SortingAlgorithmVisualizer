@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, effect } from '@angular/core';
 import { ConfigService } from '../../services/config-service';
 
 @Component({
@@ -10,14 +10,18 @@ import { ConfigService } from '../../services/config-service';
 })
 export class ConfigBar {
   algorithms = ['Selection', 'Insertion', 'Bubble', 'Merge', 'Heap', 'Quick'];
-  selectedAlgorithms: string[] = []
+  selectedAlgorithms: string[] = [];
+  mode = 'Visualize';
 
-  constructor(private configService: ConfigService) {}
+  constructor(private configService: ConfigService) {
+    effect(()=> {
+      this.selectedAlgorithms = this.configService.algorithms();
+    })
+  }
 
   toggle(alg: string) {
     const id = this.selectedAlgorithms.indexOf(alg);
-    if (id != -1) {
-      this.selectedAlgorithms.splice(id, 1);  
+    if (id != -1) { 
       this.configService.removeAlgorithm(id);
     }
     else {
@@ -30,4 +34,9 @@ export class ConfigBar {
     this.configService.setArray(arrayString.split(',').map(Number));
     console.log(this.configService.array())
   }
-}
+
+  toggleMode() {
+    this.configService.toggleMode();
+    this.mode = this.configService.mode();
+  }
+  }

@@ -31,7 +31,7 @@
     cursor: pointer;
 }
 
-.button-group button.active {
+.button-group button.active, .compare.active {
     background-color: rgb(139, 176, 255);
 }
 
@@ -55,4 +55,16 @@
     border-radius: 6px;
     outline: none;
     padding: 4px;
+}
+
+.compare {
+    background-color: blue;
+    color: white;
+    font-size: large;
+    font-weight: 500;
+    padding: 12px;
+    border-color: antiquewhite;
+    border-radius: 4px;
+    margin-right: 10px;
+    cursor: pointer;
 }

@@ -8,6 +8,9 @@
         [class.active]="selectedAlgorithms.includes(alg)">
             {{ alg }}
         </button>
+        <button (click)="toggleMode()" [class.active]="this.mode === 'Compare'" class="comparison">
+            {{ (mode == 'Visualize')? 'Compare': 'Visualize' }}
+        </button>
     </div>
     <div class="input-area">
         Input Array: 

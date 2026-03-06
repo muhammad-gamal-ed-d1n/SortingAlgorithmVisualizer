@@ -1,2 +1,8 @@
 <app-config-bar></app-config-bar>
-<app-visualizer></app-visualizer>
+
+@if ( mode === 'Visualize' ) {
+    <app-visualizer></app-visualizer>
+}
+@else {
+    <app-comparison-menu></app-comparison-menu>
+}
