@@ -1,6 +1,6 @@
 package backend.main.backend.algorithms;
 
-import backend.main.backend.StepDTO;
+import backend.main.backend.model.StepDTO;
 import lombok.RequiredArgsConstructor;
 
 import java.util.concurrent.CompletableFuture;

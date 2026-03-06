@@ -32,12 +32,7 @@ public class StepController {
     @MessageMapping("/startInsertion")
     @SendTo("/topic/insertion")
     public String start(@Payload int[] arr) {
-        // insertionSort.sort(arr.clone());
-        // selectionSort.sort(arr.clone());
-        // bubbleSort.sort(arr.clone());
-        // heapSort.sort(arr.clone());
-        quickSort.sort(arr.clone(), 0, arr.length);
-        mergeSort.sort(arr.clone(), 0, arr.length - 1);
+        
         return "Sorting Started";
     }
 }

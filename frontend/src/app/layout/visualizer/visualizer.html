@@ -1,12 +1,17 @@
-<div class="algorithms">
+<div class="main-container">
+    <div class="algorithms">
 
-    @for (alg of algmap.keys(); track $index) {
-    <div class="algorithm">
-        @for (val of algmap.get(alg); track $index) {
-        <div class="bar" [style.height]="val*20 + 'px'">
+        @for (alg of algmap.keys(); track $index) {
+        <div class="algorithm">
+            <div class="bars">
+            @for (val of algmap.get(alg); track $index) {
+            <div class="bar" [style.height]="val*20 + 'px'">
+            </div>
+            }
+            </div>
+            <div class="alg-name">{{ alg }}</div>
         </div>
         }
     </div>
-    }
-    <button (click)="start()">start</button>
+    <button class="start" (click)="start()">start</button>
 </div>

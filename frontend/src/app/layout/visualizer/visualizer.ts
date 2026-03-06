@@ -21,6 +21,14 @@ export class Visualizer {
     this.algorithms = configService.algorithms()
 
     effect(() => {
+      this.array = configService.array();
+
+      for (const alg of this.algorithms) {
+        this.algmap.set(alg, [...this.array]);
+      }
+    })
+
+    effect(() => {
       const step = this.simulationEngine.currentStep();
       if (!step) return;
       this.handleStep(step);

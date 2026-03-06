@@ -2,7 +2,6 @@
     flex: 0 0 auto;
     background-color: #1877F2;
     border-bottom: solid white 1px;
-    border-bottom-right-radius: 20px;
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
 }
 
@@ -16,18 +15,44 @@
     text-align: center;
     color: white;
     padding: 10px;
+    font-size: large;
+    font-weight: 600;
 }
 
 .button-group button {
-    background-color: white;
+    background-color: blue;
+    color: white;
+    font-size: large;
+    font-weight: 500;
     padding: 12px;
-    border-radius: 12px;
+    border-color: antiquewhite;
+    border-radius: 4px;
+    margin: 5px;
+    cursor: pointer;
 }
 
 .button-group button.active {
-    background-color: gainsboro;
+    background-color: rgb(139, 176, 255);
 }
 
 .input-area {
+    color: white;
     padding: 5px;
+}
+
+.set {
+    background-color: blue  ;
+    color: white;
+    border: solid 1px white;
+    width: 40px;
+    cursor: pointer;
+    font-size: medium;
+    border-radius: 5px;
+    margin: 2px;
+}
+
+.input {
+    border-radius: 6px;
+    outline: none;
+    padding: 4px;
 }

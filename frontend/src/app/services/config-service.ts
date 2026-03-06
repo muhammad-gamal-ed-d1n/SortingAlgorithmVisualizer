@@ -14,10 +14,7 @@ export class ConfigService {
   }
 
   removeAlgorithm(id: number) {
-    this.algorithms.update(algs => {
-      const newAlgs = algs.splice(id, 1);
-      return newAlgs;
-    });
+    this.algorithms.update(algs => algs.filter((_, index) => index !== id));
   }
 
   setArray(array: number[]) {

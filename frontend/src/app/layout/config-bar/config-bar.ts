@@ -28,5 +28,6 @@ export class ConfigBar {
 
   setArray(arrayString: string) {
     this.configService.setArray(arrayString.split(',').map(Number));
+    console.log(this.configService.array())
   }
 }
